@@ -1,4 +1,4 @@
-# People Pulse: an HR report in Power BI
+# Workforce Analytics: an HR report in Power BI
 
 A three-page Power BI report for HR and senior managers. It shows who works in a 50-person organisation, how they are rated, and how satisfaction sits next to lateness, absence and engagement.
 
